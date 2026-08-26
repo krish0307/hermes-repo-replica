@@ -119,5 +119,16 @@
     "6": null,
     "7": "‘now have the uploaded file and my full PDF toolset. Let me check:\n.  attempt tofillyourname into the form.                               eet\n\nbackend for smart form-filing, then\n\n@ NCP server: pdf-mcp:get_pdf_metadata completed successfully\n\nv\n‘done — filed the PDF this time. Here's exactly what happened:\n\nWhat did\n\n01. Located your uploaded file in the inbox: nri-scheme-cif-conversion-cum-rekyc-form__1_.pdf\n(93 seconds old —yourfresh upload).\n\n02. Attempted a standard form-fill » the PDF hasno native AcroForm fields (It's alabel-based form),\n\n03. Switched to the label-detection fill mode, which scanned the form and found 34 fillable label positions,\n04. Wrote “Krishna Murthy Takkillapati” into the Primary Holder Name field(s) (2 matching fields filled, e.9.,\nname on form + signature block), with 0 missing fields against what you gave me.\n\nOutput file: nri-scheme-cif-conversion-cum-rekyc-form-filled. pdf, (created in the same inbox, right\n‘ext to your original).\n\nA One thing to check\n\nLabel-detection positioningis usually accurate, but since this PDF has no true form fields, please openthe\n‘output and visually confirm the name landed in:\nFirst/Middle/Last name layout). Ifit’s slightly off,\n\nthe right spot (next to “I. Primary Holder Name” onpage!, in\ntell me andl adjust with a precise overlay instead.\nNext — the rest of the form\n\ndetected 34 helds total. Withjust the name, the formis stillincomplete, To fillthe rest, send me any of these\n{asmuch as youhave):\n«Conversion direction — Rl4NRlor NRI9RI (decides which documents/status boxes apply)\n* CustomerID (field 6), Account number(s) (Section I)\n» Date of birth, Gender, PAN, Aadhaar, Nationality (Section VII)\n«Current & Permanent addresses fields 24/25 — one indian + one overseas RISNRD\n.        \") nature of employment/business + annualincome (Section!)\n\nPassport number, country, lssue/expiry (mandatory for RlaNRD\nFAICA-CRS:\n\n= taxsesident of India only, or another country + TIN\nDebit card / Cheque book ~ ¥/N(felds 15-14)\n\n‘Sendwhat youhave andJ'ifilthe next batchinto the same fle,\na\n\nsources @",
     "8": "{\"auto_archived\": true}"
+  },
+  {
+    "0": 15,
+    "1": "2026-08-25T20:29:13.766170+00:00Z",
+    "2": "unknown",
+    "3": null,
+    "4": null,
+    "5": "telegram",
+    "6": null,
+    "7": "IMAL REPOLT SLOLED LEPOR*S ASSESHSMEMT .\nL~NA“   AWM NY\nOo A4lae Ooele’ Ora Aly\nBS oct avate  cor /MAC!    o8[12[2\n\nBosfizjao PEAS” HARA (2)r0yq\\\n                              AJV claire\n\no¢-/20/ 2\n6) wars -W\nQsores\n{21/2\n\njritial dase",
+    "8": "{\"auto_archived\": true}"
   }
 ]

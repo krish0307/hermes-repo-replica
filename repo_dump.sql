@@ -301,6 +301,20 @@ Debit card / Cheque book ~ ¥/N(felds 15-14)
 a
 
 sources @','{"auto_archived": true}',0);
+INSERT INTO "items" VALUES(15,'2026-08-25T20:29:13.766170+00:00Z','unknown','img_5b527190eb23.jpg','/opt/hermes/repo/images/2026-08/20260825_202913_c61e6dba5a4f788d.jpg',NULL,'c61e6dba5a4f788d',NULL,NULL,'telegram',NULL,'IMAL REPOLT SLOLED LEPOR*S ASSESHSMEMT .
+L~NA“   AWM NY
+Oo A4lae Ooele’ Ora Aly
+BS oct avate  cor /MAC!    o8[12[2
+
+Bosfizjao PEAS” HARA (2)r0yq\
+                              AJV claire
+
+o¢-/20/ 2
+6) wars -W
+Qsores
+{21/2
+
+jritial dase','{"auto_archived": true}',0);
 DELETE FROM "sqlite_sequence";
-INSERT INTO "sqlite_sequence" VALUES('items',14);
+INSERT INTO "sqlite_sequence" VALUES('items',15);
 COMMIT;
