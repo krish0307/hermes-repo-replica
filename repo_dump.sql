@@ -315,6 +315,45 @@ Qsores
 {21/2
 
 jritial dase','{"auto_archived": true}',0);
+INSERT INTO "items" VALUES(16,'2026-08-31T07:01:20.894353+00:00Z','unknown','img_032df2556b40.jpg','/opt/hermes/repo/images/2026-08/20260831_070120_18df2eac434c3446.jpg',NULL,'18df2eac434c3446',NULL,NULL,'telegram',NULL,'Limited time offer: 20% off!
+
+When you need to know what''s happening behind the hype in Al, climate tech,
+electronics, energy, robotics, and more, /EEE Spectrum is the most trusted,
+award-winning, independent authority there is.
+
+U.S. & Canada          International
+Print &         $6.66 $8.33 mont: $10.00 $42:50 month
+Digital                              4                                                 Subscribe
+‘Billed as $79.96 annualy             Billed as $119.96 annualy
+
+12 print & PDF issues per year
+
+Print
+
+$5.00 $6-25/month      $6.66 $8-33 /month*        F subscribe |
+“Billed as $59.96 annualy            “Billed as $79.96 annualy
+
+12 print issues per Be
+
+Dig  tal                            $3.33 $4.46 /month:         $3.33 $4-46 /month*            F Subscribe |
+“Billed as $39.96 annualy             “Billed as $39.96 annualy
+
+Log in to renew or manage your subscription.
+
+12 POF issues per year
+
+Subscribers Get:                    > Invitations to live events with industry insiders
+
+> Expert career advice for engineers at every level','{"auto_archived": true}',0);
+INSERT INTO "items" VALUES(17,'2026-08-31T17:52:15.965471+00:00Z','unknown','img_df4224db2896.jpg','/opt/hermes/repo/images/2026-08/20260831_175215_b9dc758547cae505.jpg',NULL,'b9dc758547cae505',NULL,NULL,'telegram',NULL,'ASSESSMENTS adminastunad
+()RVA aly 0& [11/2
+
+BO) OVA ayy wail v¢(2q >
+
+.  @ WuArS- IV (adates OA) oxlar(ze
+
+@ 26rn wosewativr 08/A QU
+vA Apadurd o&{ 210] 22 -','{"auto_archived": true}',0);
 DELETE FROM "sqlite_sequence";
-INSERT INTO "sqlite_sequence" VALUES('items',15);
+INSERT INTO "sqlite_sequence" VALUES('items',17);
 COMMIT;
