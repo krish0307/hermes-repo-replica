@@ -354,6 +354,12 @@ BO) OVA ayy wail v¢(2q >
 
 @ 26rn wosewativr 08/A QU
 vA Apadurd o&{ 210] 22 -','{"auto_archived": true}',0);
+INSERT INTO "items" VALUES(18,'2026-09-07T21:56:45.002141+00:00Z','unknown','img_821470244738.jpg','/opt/hermes/repo/images/2026-09/20260907_215645_e94602d263f46f48.jpg',NULL,'e94602d263f46f48',NULL,NULL,'telegram',NULL,'','{"auto_archived": true}',0);
+INSERT INTO "items" VALUES(19,'2026-09-07T21:56:46.466885+00:00Z','unknown','img_3aee5d17b680.jpg','/opt/hermes/repo/images/2026-09/20260907_215646_2c80b2a4235ba429.jpg',NULL,'2c80b2a4235ba429',NULL,NULL,'telegram',NULL,'a ee COMAL ra
+
+BR com ALD OSHA)
+
+S OMALDO:','{"auto_archived": true}',0);
 DELETE FROM "sqlite_sequence";
-INSERT INTO "sqlite_sequence" VALUES('items',17);
+INSERT INTO "sqlite_sequence" VALUES('items',19);
 COMMIT;
