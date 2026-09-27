@@ -360,6 +360,20 @@ INSERT INTO "items" VALUES(19,'2026-09-07T21:56:46.466885+00:00Z','unknown','img
 BR com ALD OSHA)
 
 S OMALDO:','{"auto_archived": true}',0);
+INSERT INTO "items" VALUES(20,'2026-09-26T16:33:26.987535+00:00Z','unknown','img_0d7db0dde1a9.jpg','/opt/hermes/repo/images/2026-09/20260926_163326_378f833bff087913.jpg',NULL,'378f833bff087913',NULL,NULL,'telegram',NULL,'','{"auto_archived": true}',0);
+INSERT INTO "items" VALUES(21,'2026-09-26T16:33:28.457196+00:00Z','unknown','img_c9005daa9670.jpg','/opt/hermes/repo/images/2026-09/20260926_163328_ea7fbcb8252011e8.jpg',NULL,'ea7fbcb8252011e8',NULL,NULL,'telegram',NULL,'','{"auto_archived": true}',0);
+INSERT INTO "items" VALUES(22,'2026-09-26T16:33:29.829117+00:00Z','unknown','img_308e71565554.jpg','/opt/hermes/repo/images/2026-09/20260926_163329_c7f9fec5f489e078.jpg',NULL,'c7f9fec5f489e078',NULL,NULL,'telegram',NULL,'','{"auto_archived": true}',0);
+INSERT INTO "items" VALUES(23,'2026-09-26T16:33:31.245096+00:00Z','unknown','img_12d480146e7f.jpg','/opt/hermes/repo/images/2026-09/20260926_163331_b8db629ae682f48f.jpg',NULL,'b8db629ae682f48f',NULL,NULL,'telegram',NULL,'','{"auto_archived": true}',0);
+INSERT INTO "items" VALUES(24,'2026-09-26T16:33:32.616583+00:00Z','unknown','img_8409b4dcfe03.jpg','/opt/hermes/repo/images/2026-09/20260926_163332_46a2873d4cab0df7.jpg',NULL,'46a2873d4cab0df7',NULL,NULL,'telegram',NULL,'','{"auto_archived": true}',0);
+INSERT INTO "items" VALUES(25,'2026-09-26T16:33:33.952686+00:00Z','unknown','img_cf4a264d41a2.jpg','/opt/hermes/repo/images/2026-09/20260926_163333_c373247477e764d1.jpg',NULL,'c373247477e764d1',NULL,NULL,'telegram',NULL,'','{"auto_archived": true}',0);
+INSERT INTO "items" VALUES(26,'2026-09-26T16:33:35.506615+00:00Z','unknown','img_491caa86b9c2.jpg','/opt/hermes/repo/images/2026-09/20260926_163335_1b5712f220fb0664.jpg',NULL,'1b5712f220fb0664',NULL,NULL,'telegram',NULL,'','{"auto_archived": true}',0);
+INSERT INTO "items" VALUES(27,'2026-09-26T16:39:54.226134+00:00Z','unknown','img_b7f4ecfe2305.jpg','/opt/hermes/repo/images/2026-09/20260926_163954_378f833bff087913.jpg',NULL,'378f833bff087913',NULL,NULL,'telegram',NULL,'','{"auto_archived": true}',0);
+INSERT INTO "items" VALUES(28,'2026-09-26T16:39:55.646654+00:00Z','unknown','img_67790597cdc1.jpg','/opt/hermes/repo/images/2026-09/20260926_163955_ea7fbcb8252011e8.jpg',NULL,'ea7fbcb8252011e8',NULL,NULL,'telegram',NULL,'','{"auto_archived": true}',0);
+INSERT INTO "items" VALUES(29,'2026-09-26T16:39:57.022811+00:00Z','unknown','img_2db7809ba82e.jpg','/opt/hermes/repo/images/2026-09/20260926_163957_c7f9fec5f489e078.jpg',NULL,'c7f9fec5f489e078',NULL,NULL,'telegram',NULL,'','{"auto_archived": true}',0);
+INSERT INTO "items" VALUES(30,'2026-09-26T16:39:58.512822+00:00Z','unknown','img_04c62d549216.jpg','/opt/hermes/repo/images/2026-09/20260926_163958_b8db629ae682f48f.jpg',NULL,'b8db629ae682f48f',NULL,NULL,'telegram',NULL,'','{"auto_archived": true}',0);
+INSERT INTO "items" VALUES(31,'2026-09-26T16:39:59.866804+00:00Z','unknown','img_c28d65396078.jpg','/opt/hermes/repo/images/2026-09/20260926_163959_c373247477e764d1.jpg',NULL,'c373247477e764d1',NULL,NULL,'telegram',NULL,'','{"auto_archived": true}',0);
+INSERT INTO "items" VALUES(32,'2026-09-26T16:40:01.398248+00:00Z','unknown','img_7eb5cc8a8185.jpg','/opt/hermes/repo/images/2026-09/20260926_164001_1b5712f220fb0664.jpg',NULL,'1b5712f220fb0664',NULL,NULL,'telegram',NULL,'','{"auto_archived": true}',0);
+INSERT INTO "items" VALUES(33,'2026-09-26T16:40:02.930310+00:00Z','unknown','img_3025fcd067fc.jpg','/opt/hermes/repo/images/2026-09/20260926_164002_46a2873d4cab0df7.jpg',NULL,'46a2873d4cab0df7',NULL,NULL,'telegram',NULL,'','{"auto_archived": true}',0);
 DELETE FROM "sqlite_sequence";
-INSERT INTO "sqlite_sequence" VALUES('items',19);
+INSERT INTO "sqlite_sequence" VALUES('items',33);
 COMMIT;
